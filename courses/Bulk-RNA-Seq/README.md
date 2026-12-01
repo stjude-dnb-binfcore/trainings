@@ -27,7 +27,7 @@ St. Jude employees can have access to the [recording from the workshop](https://
 ├── gitignore.txt
 ├── lectures
 |   ├── StJude-RNA-Sequencing-and-QC-metrics-2024-09-19.pdf
-|   └── StJude-RNA-Sequencing-and-QC-metrics-2024-09-19.pptx
+|   └── StJude-RNA-Sequencing-and-QC-metrics-2026-12-09.pdf
 └── README.md
 ```
 
