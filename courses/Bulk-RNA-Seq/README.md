@@ -20,9 +20,11 @@ Note: to access this page, you will need to click the link to login on the homep
 
 St. Jude employees can have access to the recordings from the workshops:
 
-- Workshop [StJude-RNA-Sequencing-and-QC-metrics-2024-09-19](https://sjcrh-my.sharepoint.com/:v:/g/personal/sfreshou_stjude_org/EfyT36KyuXdCoDEgCEz26Z8BMC7TidiHUK7-mXKtN3S0_A)
+- Workshop [Intro to CAB’s Bulk RNA-Seq and QC metrics - DNB BINF Core Workshop, 2024-09-19](https://sjcrh-my.sharepoint.com/:v:/g/personal/sfreshou_stjude_org/EfyT36KyuXdCoDEgCEz26Z8BMC7TidiHUK7-mXKtN3S0_A)
 
-- Workshop [StJude-RNA-Sequencing-and-QC-metrics-2026-12-09](https://sjcrh.sharepoint.com/sites/Team-DNB_BINF_Core/_layouts/15/stream.aspx?id=%2Fsites%2FTeam%2DDNB%5FBINF%5FCore%2FShared%20Documents%2FGeneral%2FRecordings%2FIntro%20to%20CAB%E2%80%99s%20Bulk%20RNA%2DSeq%20and%20QC%20metrics%20%2D%20DNB%20BINF%20Core%20Workshop%2D20261209%5F110359%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5122a982%2Df2f2%2D42f8%2D8999%2D70b034d2a2fe&ct=1796921493619&or=Teams%2DHL&ga=1).
+- Workshop [Intro to CAB’s Bulk RNA-Seq and QC metrics - DNB BINF Core Workshop, 2026-12-09](https://sjcrh.sharepoint.com/sites/Team-DNB_BINF_Core/_layouts/)
+
+- Workshop [Advanced RNA-Seq analysis and visualization via CAB’s R Shiny Apps, 2026-12-10](https://sjcrh.sharepoint.com/sites/Team-DNB_BINF_Core/_layouts/), presented by Cody Ramirez, PhD ([@CodyRamirez](https://github.com/CodyRamirez)) 
  
 ## Below is the main directory structure listing the analyses and data files used in this repository
 
@@ -33,7 +35,7 @@ St. Jude employees can have access to the recordings from the workshops:
 |   └── StJude-RNA-Sequencing-and-QC-metrics-2026-12-09.pdf
 ├── resources
 |   ├── cab_automapper_qc_reference.md
-|   ├── examples/          # synthetic AutoMapper QC tables (bad / acceptable / great)
+|   ├── examples/       
 |   └── rnaseq_report_examples.md
 └── README.md
 ```
