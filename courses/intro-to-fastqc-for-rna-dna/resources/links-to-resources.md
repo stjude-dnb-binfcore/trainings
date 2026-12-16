@@ -2,11 +2,13 @@
 
 
 - [FastQC Documentation](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) *Babraham Bioinformatics*.
-- [FastQC Tutorial and FAQ](https://rtsf.natsci.msu.edu/genomics/technical-documents/fastqc-tutorial-and-faq.aspx) *Michigan State Univerisy*, Research Technology Support Facility.
+- [FastQC Tutorial and FAQ](https://rtsf.natsci.msu.edu/genomics/technical-documents/fastqc-tutorial-and-faq.aspx) *Michigan State University*, Research Technology Support Facility.
 
 
 
 ### Questions?
+
+
 If you have any follow up questions about the material presented in this course, please feel free to create an [issue](https://github.com/stjude-dnb-binfcore/trainings/issues).
 
 
