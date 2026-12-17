@@ -27,6 +27,8 @@ cd $(dirname "${BASH_SOURCE[0]}")/Trainings/courses/<course_of_interest>
 |  ├── ChIP-Seq
 |  ├── data-organization
 |  ├── github-team-guide
+|  ├── hpc-memory-diagnostics
+|  ├── intro-to-fastqc-for-rna-dna
 |  ├── sc-epigenie-repo
 |  ├── sc-RNA-Seq
 |  ├── sc-rna-seq-pitfalls
