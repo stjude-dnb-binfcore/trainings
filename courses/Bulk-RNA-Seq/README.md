@@ -34,10 +34,7 @@ St. Jude employees can have access to the recordings from the workshops:
 |   └── StJude-RNA-Sequencing-and-QC-metrics-2026-12-09.pdf
 ├── resources
 |   ├── cab_automapper_qc_reference.html
-|   ├── cab_automapper_qc_reference.md
-|   ├── examples/  
-|   ├── rnaseq_report_examples.html
-|   └── rnaseq_report_examples.md
+|   └── cab_automapper_qc_reference.md
 └── README.md
 ```
 

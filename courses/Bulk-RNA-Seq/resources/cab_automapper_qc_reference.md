@@ -7,7 +7,6 @@ Training reference aligned with the **CAB AutoMapper RNA-seq** deliverables and 
 
 Downstream QC and DE are often explored in CAB’s [R Shiny apps](http://ibex.stjude.org/) (e.g. RNAseqV2).
 
-> **Note:** Sample tables in `examples/` are **fictional** teaching examples. They mimic AutoMapper report layout and CAB PASS/WARNING rules; they are not copied from a real project.
 
 ---
 
@@ -81,13 +80,4 @@ If **technical variation** (depth, degradation, batch) separates samples on PC1 
 
 ---
 
-## 3. Files in this folder
 
-| File | Purpose |
-| --- | --- |
-| `rnaseq_report_examples.md` | Narrative walkthrough: **bad** vs **acceptable** vs **great** projects |
-| `examples/example_*_read_counts.tsv` | Synthetic **read processing** tables |
-| `examples/example_*_alignment_distribution.tsv` | Synthetic **alignment & distribution** tables |
-| `cab_automapper_qc_reference.md` | This threshold / glossary sheet |
-
-See `examples/README.md` for how to use the TSV files in class.
